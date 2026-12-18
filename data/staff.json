@@ -43,6 +43,28 @@
         "Lash lift",
         "Obrve"
       ]
+    },
+    {
+      "name": "Nina",
+      "role": "Depilacija i masaže",
+      "img": "img/tim-5.webp",
+      "bio": "Depilacija, relaksacijske i anticelulitne masaže.",
+      "tags": [
+        "Depilacija",
+        "Masaža",
+        "Tijelo"
+      ]
+    },
+    {
+      "name": "Sara",
+      "role": "Njega lica",
+      "img": "img/tim-6.webp",
+      "bio": "Čišćenje lica, hydrafacial i tretmani njege kože.",
+      "tags": [
+        "Lice",
+        "Hydrafacial",
+        "Tretmani"
+      ]
     }
   ]
 }
