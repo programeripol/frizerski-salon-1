@@ -1,6 +1,6 @@
 /* Uređivanje izravno na stranici. Učitava se samo uz ?uredi u adresi. */
 (function(){
-const REPO='programeripol/manuela',BR='main',API='https://api.github.com/repos/'+REPO+'/contents/';
+const REPO='programeripol/frizerski-salon-1',BR='main',API='https://api.github.com/repos/'+REPO+'/contents/';
 const FILES={services:'data/services.json',staff:'data/staff.json',testimonials:'data/testimonials.json',gallery:'data/gallery.json',info:'data/info.json',categories:'data/categories.json',hours:'data/hours.json'};
 let TOKEN='';try{TOKEN=localStorage.getItem('s54tok')||''}catch(e){}
 const CAM='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>',BIN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>';
