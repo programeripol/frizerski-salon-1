@@ -1,0 +1,190 @@
+{
+  "items": [
+    {
+      "name": "Pranje i sušenje kose",
+      "dur": 30,
+      "price": 15,
+      "cat": "frizerski"
+    },
+    {
+      "name": "Šišanje",
+      "dur": 30,
+      "price": 20,
+      "cat": "frizerski"
+    },
+    {
+      "name": "Šišanje i feniranje",
+      "dur": 45,
+      "price": 28,
+      "cat": "frizerski"
+    },
+    {
+      "name": "Svečana frizura",
+      "dur": 60,
+      "price": 35,
+      "cat": "frizerski"
+    },
+    {
+      "name": "Bojanje izrasta",
+      "dur": 60,
+      "price": 35,
+      "cat": "frizerski"
+    },
+    {
+      "name": "Bojanje cijele dužine",
+      "dur": 90,
+      "price": 50,
+      "cat": "frizerski"
+    },
+    {
+      "name": "Balayage",
+      "dur": 150,
+      "price": 110,
+      "cat": "frizerski"
+    },
+    {
+      "name": "Muško šišanje",
+      "dur": 30,
+      "price": 15,
+      "cat": "frizerski"
+    },
+    {
+      "name": "Ugradnja trepavica 1 na 1",
+      "dur": 120,
+      "price": 50,
+      "cat": "oci"
+    },
+    {
+      "name": "Nadopuna trepavica",
+      "dur": 60,
+      "price": 30,
+      "cat": "oci"
+    },
+    {
+      "name": "Lash lift",
+      "dur": 60,
+      "price": 40,
+      "cat": "oci"
+    },
+    {
+      "name": "Oblikovanje obrva",
+      "dur": 30,
+      "price": 12,
+      "cat": "oci"
+    },
+    {
+      "name": "Bojanje obrva",
+      "dur": 20,
+      "price": 8,
+      "cat": "oci"
+    },
+    {
+      "name": "Brow lift",
+      "dur": 45,
+      "price": 40,
+      "cat": "oci"
+    },
+    {
+      "name": "Manikura",
+      "dur": 45,
+      "price": 20,
+      "cat": "nokti"
+    },
+    {
+      "name": "Trajni lak ruke",
+      "dur": 60,
+      "price": 25,
+      "cat": "nokti"
+    },
+    {
+      "name": "Geliranje noktiju",
+      "dur": 90,
+      "price": 40,
+      "cat": "nokti"
+    },
+    {
+      "name": "Skidanje gela",
+      "dur": 20,
+      "price": 8,
+      "cat": "nokti"
+    },
+    {
+      "name": "Pedikura",
+      "dur": 60,
+      "price": 30,
+      "cat": "nokti"
+    },
+    {
+      "name": "Trajni lak noge",
+      "dur": 60,
+      "price": 28,
+      "cat": "nokti"
+    },
+    {
+      "name": "Klasično čišćenje lica",
+      "dur": 60,
+      "price": 40,
+      "cat": "lice"
+    },
+    {
+      "name": "Hydrafacial",
+      "dur": 60,
+      "price": 90,
+      "cat": "lice"
+    },
+    {
+      "name": "Masaža lica",
+      "dur": 30,
+      "price": 25,
+      "cat": "lice"
+    },
+    {
+      "name": "Mikrodermoabrazija",
+      "dur": 45,
+      "price": 35,
+      "cat": "lice"
+    },
+    {
+      "name": "Depilacija cijelih nogu",
+      "dur": 45,
+      "price": 30,
+      "cat": "depilacija"
+    },
+    {
+      "name": "Depilacija bikini zone",
+      "dur": 20,
+      "price": 15,
+      "cat": "depilacija"
+    },
+    {
+      "name": "Depilacija pazuha",
+      "dur": 15,
+      "price": 10,
+      "cat": "depilacija"
+    },
+    {
+      "name": "Depilacija lica",
+      "dur": 15,
+      "price": 10,
+      "cat": "depilacija"
+    },
+    {
+      "name": "Masaža cijelog tijela",
+      "dur": 60,
+      "price": 45,
+      "cat": "tijelo"
+    },
+    {
+      "name": "Masaža leđa",
+      "dur": 30,
+      "price": 25,
+      "cat": "tijelo"
+    },
+    {
+      "name": "Anticelulitna masaža",
+      "dur": 30,
+      "price": 30,
+      "cat": "tijelo"
+    }
+  ]
+}

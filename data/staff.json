@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "name": "Lana",
+      "role": "Frizerka, kolorist",
+      "img": "img/tim-1.webp",
+      "bio": "Šišanje, bojanje, balayage i svečane frizure.",
+      "tags": [
+        "Šišanje",
+        "Bojanje",
+        "Balayage"
+      ]
+    },
+    {
+      "name": "Maja",
+      "role": "Frizerka",
+      "img": "img/tim-2.webp",
+      "bio": "Šišanje, feniranje i njega kose za žene i muškarce.",
+      "tags": [
+        "Šišanje",
+        "Feniranje",
+        "Njega kose"
+      ]
+    },
+    {
+      "name": "Petra",
+      "role": "Nokti i pedikura",
+      "img": "img/tim-3.webp",
+      "bio": "Gel nokti, trajni lak i pedikura.",
+      "tags": [
+        "Gel",
+        "Trajni lak",
+        "Pedikura"
+      ]
+    },
+    {
+      "name": "Iva",
+      "role": "Trepavice i obrve",
+      "img": "img/tim-4.webp",
+      "bio": "Ugradnja trepavica, lash lift i oblikovanje obrva.",
+      "tags": [
+        "Trepavice",
+        "Lash lift",
+        "Obrve"
+      ]
+    }
+  ]
+}

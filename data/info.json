@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "hours": "Pon-Pet 8-20, Sub 9-14",
+      "addr1": "Ulica primjera 1",
+      "addr2": "10000 Zagreb",
+      "phone": "01 000 0000",
+      "email": "info@vas-salon.hr",
+      "booking_mail": "info@kuzis.hr",
+      "hero_img": "img/hero-art.webp",
+      "frame_img": "img/tim-grupa-2.webp",
+      "ig_feed": ""
+    }
+  ]
+}
